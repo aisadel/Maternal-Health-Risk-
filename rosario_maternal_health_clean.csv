@@ -1,0 +1,961 @@
+record_id,reg_year,barangay,purok,age,parity,gravidity,gest_wk_first_visit,visits_done,bmi_cat,bp_cat,anemia_flag,tt_status,prev_complication,travel_cat,delivery_type,delivery_place,birth_attendant,birth_weight_cat,high_risk_outcome
+R-0001,2020,Brgy A,Purok 1,27,0,1,11,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0002,2020,Brgy A,Purok 1,26,1,2,8,10,Overweight,Normal,Yes,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0003,2020,Brgy A,Purok 2,21,0,1,6,6,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0004,2020,Brgy A,Purok 1,38,1,2,7,6,Normal,Normal,No,Complete,No,Near,Cesarean,Home,Hilot/TBA,Normal,No
+R-0005,2020,Brgy A,Purok 2,26,3,4,10,5,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0006,2020,Brgy A,Purok 2,26,0,1,14,6,Underweight,Normal,No,Incomplete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0007,2020,Brgy A,Purok 2,21,1,2,13,6,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0008,2020,Brgy A,Purok 2,32,0,1,9,7,Overweight,High,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0009,2020,Brgy A,Purok 4,15,0,1,13,4,Obese,High,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0010,2020,Brgy A,Purok 4,27,3,4,9,11,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0011,2020,Brgy B,Purok 2,24,1,2,7,8,Normal,Normal,Yes,Complete,No,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0012,2020,Brgy B,Purok 3,33,2,3,13,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0013,2020,Brgy B,Purok 2,28,2,3,16,6,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0014,2020,Brgy B,Purok 4,26,3,5,7,7,Overweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0015,2020,Brgy B,Purok 3,20,0,2,5,10,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0016,2020,Brgy B,Purok 3,24,3,4,11,7,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0017,2020,Brgy B,Purok 1,34,2,4,8,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0018,2020,Brgy B,Purok 3,40,3,5,18,5,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0019,2020,Brgy B,Purok 4,21,0,1,9,8,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0020,2020,Brgy B,Purok 4,30,2,3,12,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0021,2020,Brgy B,Purok 3,28,0,1,7,11,Underweight,Elevated,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0022,2020,Brgy B,Purok 4,33,0,1,18,4,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0023,2020,Brgy B,Purok 3,33,4,5,10,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0024,2020,Brgy C,Purok 1,15,0,1,9,9,Overweight,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0025,2020,Brgy C,Purok 3,40,3,4,9,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0026,2020,Brgy C,Purok 3,32,5,6,8,8,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0027,2020,Brgy C,Purok 1,26,2,3,16,6,Overweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0028,2020,Brgy C,Purok 3,29,0,1,7,9,Overweight,High,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0029,2020,Brgy C,Purok 4,20,0,1,15,2,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0030,2020,Brgy C,Purok 2,26,0,1,13,8,Normal,Normal,Yes,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0031,2020,Brgy C,Purok 1,21,1,2,8,4,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0032,2020,Brgy C,Purok 2,24,0,1,13,7,Normal,High,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0033,2020,Brgy D,Purok 3,17,0,1,13,8,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0034,2020,Brgy D,Purok 2,15,0,1,17,3,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0035,2020,Brgy D,Purok 2,27,3,4,8,5,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0036,2020,Brgy D,Purok 1,24,2,3,6,8,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0037,2020,Brgy D,Purok 3,15,0,1,22,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0038,2020,Brgy D,Purok 4,22,0,1,14,5,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0039,2020,Brgy D,Purok 1,31,2,3,12,8,Underweight,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Midwife,Low (<2500 g),Yes
+R-0040,2020,Brgy D,Purok 2,33,2,3,14,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0041,2020,Brgy D,Purok 2,25,3,4,14,6,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0042,2020,Brgy D,Purok 4,21,0,1,11,4,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0043,2020,Brgy D,Purok 4,33,2,3,8,7,Normal,Elevated,No,Incomplete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0044,2020,Brgy D,Purok 3,27,1,2,17,6,Normal,Normal,No,Incomplete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0045,2020,Brgy E,Purok 2,18,0,2,14,4,Overweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0046,2020,Brgy E,Purok 3,26,0,1,14,7,Underweight,Normal,No,Complete,No,Moderate,Cesarean,Home,Hilot/TBA,Normal,No
+R-0047,2020,Brgy E,Purok 1,30,3,4,12,7,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0048,2020,Brgy E,Purok 4,34,2,3,17,7,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0049,2020,Brgy E,Purok 4,34,0,1,19,5,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0050,2020,Brgy E,Purok 4,16,0,1,17,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0051,2020,Brgy E,Purok 2,26,1,2,13,6,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0052,2020,Brgy E,Purok 4,24,1,2,10,8,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0053,2020,Brgy E,Purok 4,23,1,2,11,5,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0054,2020,Brgy E,Purok 1,18,0,1,17,5,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0055,2020,Brgy E,Purok 2,23,0,1,12,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0056,2020,Brgy E,Purok 4,18,0,1,10,7,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0057,2020,Brgy E,Purok 4,24,2,3,5,10,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0058,2020,Brgy E,Purok 2,33,3,4,10,2,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0059,2020,Brgy E,Purok 3,24,0,1,10,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0060,2020,Brgy E,Purok 1,24,0,1,11,6,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Low (<2500 g),No
+R-0061,2020,Brgy E,Purok 4,32,1,2,7,6,Normal,Normal,No,Incomplete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0062,2020,Brgy E,Purok 1,30,0,1,20,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0063,2020,Brgy E,Purok 4,23,1,2,12,6,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0064,2020,Brgy E,Purok 3,20,0,2,10,6,Overweight,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Physician,Low (<2500 g),Yes
+R-0065,2020,Brgy F,Purok 2,26,0,1,14,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0066,2020,Brgy F,Purok 4,29,5,6,17,4,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0067,2020,Brgy F,Purok 3,31,1,2,9,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0068,2020,Brgy F,Purok 3,35,4,5,13,3,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0069,2020,Brgy F,Purok 1,30,3,4,12,8,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0070,2020,Brgy F,Purok 4,30,2,3,20,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0071,2020,Brgy F,Purok 1,34,1,2,10,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0072,2020,Brgy F,Purok 3,20,0,1,12,5,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0073,2020,Brgy F,Purok 1,33,3,4,16,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0074,2020,Brgy F,Purok 4,28,0,1,15,7,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Low (<2500 g),Yes
+R-0075,2020,Brgy F,Purok 2,32,2,3,8,7,Normal,Elevated,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0076,2020,Brgy F,Purok 4,25,2,3,14,8,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0077,2020,Brgy F,Purok 4,25,2,3,8,8,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0078,2020,Brgy F,Purok 3,26,0,1,11,6,Overweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0079,2020,Brgy F,Purok 3,28,1,2,17,2,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Low (<2500 g),No
+R-0080,2020,Brgy F,Purok 4,18,0,1,10,8,Overweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0081,2020,Brgy F,Purok 3,28,0,1,9,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0082,2020,Brgy F,Purok 2,22,0,1,19,5,Overweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,No
+R-0083,2020,Brgy G,Purok 3,30,2,4,14,7,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0084,2020,Brgy G,Purok 1,35,2,3,8,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0085,2020,Brgy G,Purok 2,16,0,1,10,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0086,2020,Brgy G,Purok 3,29,1,2,18,4,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0087,2020,Brgy G,Purok 2,15,0,1,24,3,Overweight,Normal,Yes,Incomplete,No,Moderate,Cesarean,Home,Hilot/TBA,Normal,No
+R-0088,2020,Brgy G,Purok 3,18,0,1,17,1,Normal,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0089,2020,Brgy G,Purok 2,29,2,3,10,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0090,2020,Brgy G,Purok 2,29,2,3,9,6,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0091,2020,Brgy G,Purok 1,26,1,2,14,4,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0092,2020,Brgy G,Purok 2,28,2,3,12,6,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0093,2020,Brgy G,Purok 1,18,0,1,18,7,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0094,2020,Brgy G,Purok 3,26,0,1,16,7,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,No
+R-0095,2020,Brgy G,Purok 1,21,0,1,16,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0096,2020,Brgy G,Purok 3,27,0,1,14,6,Obese,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,No
+R-0097,2020,Brgy G,Purok 4,36,3,4,10,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0098,2020,Brgy G,Purok 2,29,2,3,20,2,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0099,2020,Brgy G,Purok 4,28,3,4,11,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0100,2020,Brgy H,Purok 4,23,4,5,16,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0101,2020,Brgy H,Purok 2,27,0,1,18,5,Normal,Normal,Yes,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0102,2020,Brgy H,Purok 1,28,0,1,13,6,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0103,2020,Brgy H,Purok 1,36,4,6,19,5,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0104,2020,Brgy H,Purok 3,20,0,2,14,5,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0105,2020,Brgy H,Purok 3,28,1,2,7,8,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0106,2020,Brgy H,Purok 4,21,1,3,19,4,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0107,2020,Brgy H,Purok 4,24,1,2,10,6,Normal,Elevated,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0108,2020,Brgy H,Purok 1,28,0,1,12,6,Obese,High,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0109,2020,Brgy H,Purok 4,30,2,3,15,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0110,2020,Brgy H,Purok 1,27,2,3,6,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0111,2020,Brgy I,Purok 4,31,1,2,12,5,Obese,Elevated,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0112,2020,Brgy I,Purok 1,19,0,1,18,3,Overweight,High,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0113,2020,Brgy I,Purok 1,28,0,1,17,4,Overweight,Normal,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0114,2020,Brgy I,Purok 1,38,8,9,15,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0115,2020,Brgy I,Purok 2,37,2,4,15,2,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0116,2020,Brgy I,Purok 3,25,0,2,14,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0117,2020,Brgy I,Purok 1,19,0,1,12,4,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0118,2020,Brgy I,Purok 1,33,2,3,9,5,Underweight,Normal,No,Incomplete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0119,2020,Brgy I,Purok 2,31,2,3,14,3,Normal,High,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0120,2020,Brgy I,Purok 1,23,0,2,14,6,Underweight,Normal,No,Complete,Yes,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0121,2020,Brgy I,Purok 2,35,2,3,11,7,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0122,2020,Brgy I,Purok 4,15,0,1,13,7,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0123,2020,Brgy I,Purok 3,24,0,1,17,4,Normal,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0124,2020,Brgy I,Purok 3,30,2,3,17,5,Overweight,Elevated,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0125,2020,Brgy I,Purok 1,33,2,3,17,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0126,2020,Brgy I,Purok 2,29,1,2,13,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0127,2020,Brgy I,Purok 3,24,0,1,15,2,Underweight,Normal,No,Complete,Yes,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0128,2020,Brgy I,Purok 1,24,2,4,17,4,Overweight,Normal,Yes,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0129,2020,Brgy I,Purok 1,26,1,2,11,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0130,2020,Brgy J,Purok 3,26,3,4,10,4,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0131,2020,Brgy J,Purok 1,24,0,1,9,5,Underweight,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0132,2020,Brgy J,Purok 4,30,1,2,21,4,Overweight,High,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0133,2020,Brgy J,Purok 1,32,0,2,14,5,Normal,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0134,2020,Brgy J,Purok 4,37,2,4,19,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0135,2020,Brgy J,Purok 4,21,1,2,17,4,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Low (<2500 g),Yes
+R-0136,2020,Brgy J,Purok 1,27,2,3,16,5,Normal,Elevated,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0137,2021,Brgy A,Purok 1,22,1,2,15,2,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0138,2021,Brgy A,Purok 2,31,5,6,7,7,Underweight,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0139,2021,Brgy A,Purok 4,20,0,1,17,3,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0140,2021,Brgy A,Purok 2,26,1,2,20,5,Underweight,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0141,2021,Brgy A,Purok 2,35,2,4,10,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0142,2021,Brgy A,Purok 3,31,2,3,8,8,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0143,2021,Brgy A,Purok 2,16,0,1,16,8,Normal,Normal,No,Complete,Yes,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0144,2021,Brgy A,Purok 1,29,2,3,7,8,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0145,2021,Brgy A,Purok 4,37,1,2,13,5,Obese,High,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Low (<2500 g),No
+R-0146,2021,Brgy A,Purok 2,33,3,4,10,8,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0147,2021,Brgy A,Purok 3,25,0,1,16,7,Normal,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0148,2021,Brgy A,Purok 1,30,3,4,11,5,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0149,2021,Brgy A,Purok 3,26,0,2,11,7,Overweight,High,No,Complete,Yes,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0150,2021,Brgy A,Purok 4,25,1,2,12,4,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0151,2021,Brgy A,Purok 1,26,0,1,9,9,Normal,High,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0152,2021,Brgy A,Purok 4,19,0,1,10,7,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0153,2021,Brgy A,Purok 4,21,0,2,16,9,Underweight,Normal,Yes,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0154,2021,Brgy A,Purok 1,19,0,2,18,4,Normal,Elevated,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0155,2021,Brgy A,Purok 4,18,0,1,7,9,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0156,2021,Brgy A,Purok 2,26,3,4,10,8,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0157,2021,Brgy B,Purok 3,22,0,1,11,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0158,2021,Brgy B,Purok 3,15,0,1,12,6,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0159,2021,Brgy B,Purok 2,15,0,1,9,7,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0160,2021,Brgy B,Purok 4,15,0,1,12,4,Obese,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,Yes
+R-0161,2021,Brgy B,Purok 3,35,3,4,11,6,Normal,Normal,Yes,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0162,2021,Brgy B,Purok 4,28,1,2,8,6,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0163,2021,Brgy B,Purok 2,20,0,1,17,5,Normal,Normal,No,Incomplete,No,Near,Cesarean,Health facility,Physician,Normal,Yes
+R-0164,2021,Brgy B,Purok 4,20,0,1,13,8,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0165,2021,Brgy B,Purok 1,15,0,1,14,6,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0166,2021,Brgy B,Purok 2,18,0,1,7,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0167,2021,Brgy B,Purok 3,15,0,2,12,5,Underweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,Yes
+R-0168,2021,Brgy B,Purok 3,32,4,5,11,9,Underweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0169,2021,Brgy B,Purok 4,27,0,1,6,6,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0170,2021,Brgy B,Purok 2,27,0,1,6,6,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0171,2021,Brgy B,Purok 1,28,2,4,6,10,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0172,2021,Brgy B,Purok 1,29,1,2,13,7,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Physician,Low (<2500 g),Yes
+R-0173,2021,Brgy B,Purok 2,32,2,3,7,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0174,2021,Brgy B,Purok 1,21,0,2,7,6,Underweight,Elevated,Yes,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0175,2021,Brgy B,Purok 4,21,0,1,23,4,Underweight,Normal,Yes,Complete,No,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0176,2021,Brgy B,Purok 4,33,2,3,12,8,Underweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0177,2021,Brgy B,Purok 4,29,0,1,14,6,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0178,2021,Brgy B,Purok 2,23,2,3,10,7,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Low (<2500 g),Yes
+R-0179,2021,Brgy B,Purok 1,31,3,5,14,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0180,2021,Brgy B,Purok 4,33,3,4,8,8,Normal,High,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0181,2021,Brgy B,Purok 2,23,1,2,9,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0182,2021,Brgy B,Purok 2,22,1,2,12,4,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0183,2021,Brgy C,Purok 3,34,4,5,8,10,Underweight,Normal,No,Complete,Yes,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0184,2021,Brgy C,Purok 4,36,3,4,9,7,Normal,Normal,No,Complete,Yes,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0185,2021,Brgy C,Purok 4,25,0,1,14,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0186,2021,Brgy C,Purok 2,41,4,5,11,7,Overweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,Yes
+R-0187,2021,Brgy C,Purok 4,23,1,2,11,8,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0188,2021,Brgy C,Purok 3,27,1,2,9,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0189,2021,Brgy C,Purok 1,34,2,3,15,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0190,2021,Brgy C,Purok 3,42,3,5,14,5,Obese,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0191,2021,Brgy C,Purok 1,16,0,1,10,8,Normal,Elevated,No,Incomplete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0192,2021,Brgy C,Purok 4,35,4,5,14,5,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0193,2021,Brgy D,Purok 4,29,2,3,6,10,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0194,2021,Brgy D,Purok 1,23,1,3,14,5,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0195,2021,Brgy D,Purok 1,23,1,2,17,4,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0196,2021,Brgy D,Purok 1,28,1,2,11,6,Obese,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0197,2021,Brgy D,Purok 2,26,1,3,15,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0198,2021,Brgy D,Purok 2,32,5,6,13,3,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0199,2021,Brgy D,Purok 4,26,1,2,12,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0200,2021,Brgy D,Purok 1,20,0,1,17,3,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Low (<2500 g),Yes
+R-0201,2021,Brgy D,Purok 2,28,3,4,11,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0202,2021,Brgy D,Purok 3,23,1,2,16,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0203,2021,Brgy D,Purok 1,19,0,1,13,7,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0204,2021,Brgy D,Purok 1,15,0,2,19,5,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0205,2021,Brgy E,Purok 4,25,1,2,12,6,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0206,2021,Brgy E,Purok 1,26,1,2,4,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0207,2021,Brgy E,Purok 4,33,3,4,18,5,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0208,2021,Brgy E,Purok 4,23,0,2,10,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0209,2021,Brgy E,Purok 3,26,1,2,11,9,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0210,2021,Brgy E,Purok 3,22,0,2,11,5,Obese,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0211,2021,Brgy E,Purok 3,36,2,3,14,3,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0212,2021,Brgy E,Purok 3,15,0,1,17,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0213,2021,Brgy E,Purok 3,28,0,1,15,8,Obese,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0214,2021,Brgy E,Purok 4,28,3,4,14,5,Normal,Normal,No,Complete,Yes,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0215,2021,Brgy E,Purok 3,33,8,10,13,5,Normal,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0216,2021,Brgy E,Purok 2,32,2,3,16,5,Normal,High,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0217,2021,Brgy E,Purok 2,33,2,4,12,5,Underweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0218,2021,Brgy E,Purok 4,19,0,1,15,4,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0219,2021,Brgy E,Purok 2,26,1,3,12,4,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0220,2021,Brgy E,Purok 1,31,1,2,12,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0221,2021,Brgy E,Purok 4,15,0,1,12,10,Obese,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,Yes
+R-0222,2021,Brgy E,Purok 3,29,2,3,18,8,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0223,2021,Brgy E,Purok 2,28,1,2,16,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0224,2021,Brgy E,Purok 1,28,3,4,16,6,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0225,2021,Brgy E,Purok 3,19,0,1,12,7,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0226,2021,Brgy E,Purok 1,21,0,1,13,5,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0227,2021,Brgy E,Purok 3,34,3,4,10,10,Overweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,No
+R-0228,2021,Brgy E,Purok 4,34,6,7,10,6,Obese,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0229,2021,Brgy E,Purok 2,33,1,2,19,5,Underweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,Yes
+R-0230,2021,Brgy E,Purok 4,32,2,3,13,6,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0231,2021,Brgy E,Purok 4,30,3,4,12,7,Normal,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0232,2021,Brgy F,Purok 2,26,2,3,14,6,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0233,2021,Brgy F,Purok 3,22,1,2,13,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0234,2021,Brgy F,Purok 4,27,2,4,16,4,Obese,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0235,2021,Brgy F,Purok 3,27,4,5,12,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Family member,Normal,No
+R-0236,2021,Brgy F,Purok 4,20,3,4,13,1,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0237,2021,Brgy F,Purok 2,31,1,2,15,11,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0238,2021,Brgy F,Purok 4,24,0,1,13,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0239,2021,Brgy F,Purok 3,32,1,3,7,9,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0240,2021,Brgy F,Purok 2,25,4,5,18,4,Obese,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0241,2021,Brgy F,Purok 4,23,1,2,19,6,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0242,2021,Brgy F,Purok 2,26,1,2,11,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0243,2021,Brgy F,Purok 4,21,0,1,10,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0244,2021,Brgy F,Purok 1,31,0,1,19,3,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0245,2021,Brgy G,Purok 4,26,2,3,13,8,Overweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0246,2021,Brgy G,Purok 3,17,0,1,15,4,Underweight,Elevated,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0247,2021,Brgy G,Purok 3,24,0,2,15,3,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0248,2021,Brgy G,Purok 1,29,1,2,17,1,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0249,2021,Brgy G,Purok 4,29,2,3,17,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0250,2021,Brgy G,Purok 3,15,0,1,20,4,Obese,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Low (<2500 g),Yes
+R-0251,2021,Brgy G,Purok 3,22,1,2,19,4,Underweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0252,2021,Brgy G,Purok 4,25,1,2,18,3,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0253,2021,Brgy G,Purok 1,15,0,1,12,7,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0254,2021,Brgy G,Purok 3,22,0,1,14,5,Obese,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0255,2021,Brgy G,Purok 2,44,1,2,15,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0256,2021,Brgy H,Purok 3,38,0,1,11,3,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0257,2021,Brgy H,Purok 3,25,1,2,10,7,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0258,2021,Brgy H,Purok 3,30,1,2,17,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0259,2021,Brgy H,Purok 2,20,0,1,10,5,Normal,Normal,No,Incomplete,No,Far,Cesarean,Home,Hilot/TBA,Normal,No
+R-0260,2021,Brgy H,Purok 4,36,3,4,13,6,Underweight,Normal,Yes,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0261,2021,Brgy H,Purok 4,15,0,2,15,0,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Low (<2500 g),Yes
+R-0262,2021,Brgy H,Purok 3,28,2,3,20,2,Overweight,Elevated,No,Complete,No,Far,Normal vaginal,Home,Family member,Normal,No
+R-0263,2021,Brgy H,Purok 3,16,0,1,19,6,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0264,2021,Brgy H,Purok 1,38,5,6,17,3,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0265,2021,Brgy H,Purok 1,25,0,1,10,5,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0266,2021,Brgy H,Purok 3,37,1,2,15,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0267,2021,Brgy H,Purok 3,40,3,4,18,4,Underweight,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0268,2021,Brgy H,Purok 3,28,2,3,13,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0269,2021,Brgy H,Purok 4,21,0,1,20,5,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0270,2021,Brgy H,Purok 3,35,6,7,12,6,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0271,2021,Brgy H,Purok 4,30,3,4,18,5,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0272,2021,Brgy I,Purok 2,15,0,1,21,1,Normal,Normal,No,Complete,Yes,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0273,2021,Brgy I,Purok 4,30,3,4,21,1,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0274,2021,Brgy I,Purok 2,36,3,4,19,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0275,2021,Brgy I,Purok 3,34,2,3,14,4,Normal,Elevated,No,Complete,No,Far,Cesarean,Health facility,Nurse,Normal,No
+R-0276,2021,Brgy I,Purok 2,21,0,1,9,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0277,2021,Brgy I,Purok 3,20,0,2,15,5,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0278,2021,Brgy I,Purok 4,23,0,1,16,3,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0279,2021,Brgy I,Purok 3,26,1,2,13,5,Underweight,Elevated,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0280,2021,Brgy I,Purok 4,32,0,1,12,8,Normal,High,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0281,2021,Brgy I,Purok 1,23,3,4,18,2,Underweight,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0282,2021,Brgy I,Purok 4,24,0,1,14,5,Obese,Normal,No,Complete,No,Far,Cesarean,Home,Hilot/TBA,Normal,No
+R-0283,2021,Brgy I,Purok 4,28,0,1,12,3,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0284,2021,Brgy I,Purok 1,32,3,4,23,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0285,2021,Brgy I,Purok 3,37,2,3,20,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0286,2021,Brgy I,Purok 2,22,0,1,22,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0287,2021,Brgy I,Purok 3,31,2,3,14,8,Normal,Elevated,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0288,2021,Brgy I,Purok 4,23,2,3,12,3,Underweight,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0289,2021,Brgy I,Purok 3,29,3,4,16,4,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Home,Family member,Normal,No
+R-0290,2021,Brgy I,Purok 1,28,0,1,11,5,Overweight,Normal,Yes,Complete,No,Far,Cesarean,Health facility,Nurse,Normal,No
+R-0291,2021,Brgy I,Purok 3,26,1,2,13,7,Overweight,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0292,2021,Brgy J,Purok 4,26,0,1,15,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0293,2021,Brgy J,Purok 2,32,1,2,13,7,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0294,2021,Brgy J,Purok 4,21,0,1,18,5,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0295,2021,Brgy J,Purok 4,28,0,2,17,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0296,2021,Brgy J,Purok 2,34,5,6,19,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0297,2021,Brgy J,Purok 2,22,0,1,12,3,Normal,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0298,2021,Brgy J,Purok 1,29,1,2,18,2,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0299,2021,Brgy J,Purok 1,22,0,1,15,3,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0300,2021,Brgy J,Purok 1,24,0,1,14,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0301,2022,Brgy A,Purok 1,15,0,1,13,9,Normal,Elevated,No,Incomplete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0302,2022,Brgy A,Purok 2,24,1,2,9,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0303,2022,Brgy A,Purok 4,35,3,4,13,3,Normal,Normal,No,Complete,Yes,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0304,2022,Brgy A,Purok 4,21,0,1,8,9,Normal,Elevated,No,Incomplete,No,Near,Normal vaginal,Home,Family member,Normal,No
+R-0305,2022,Brgy A,Purok 2,18,0,1,8,6,Normal,High,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0306,2022,Brgy A,Purok 4,19,0,1,7,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0307,2022,Brgy A,Purok 1,16,0,1,6,10,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0308,2022,Brgy A,Purok 4,15,0,1,16,8,Obese,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0309,2022,Brgy A,Purok 4,23,1,2,4,10,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0310,2022,Brgy A,Purok 4,26,1,2,15,5,Normal,Elevated,Yes,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0311,2022,Brgy A,Purok 4,17,0,1,11,5,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0312,2022,Brgy B,Purok 1,16,0,1,19,7,Normal,Normal,Yes,Complete,No,Near,Cesarean,Health facility,Midwife,Low (<2500 g),Yes
+R-0313,2022,Brgy B,Purok 4,15,0,1,8,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0314,2022,Brgy B,Purok 1,27,3,4,12,6,Overweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Low (<2500 g),No
+R-0315,2022,Brgy B,Purok 4,18,0,1,13,11,Normal,Elevated,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0316,2022,Brgy B,Purok 2,38,1,2,14,6,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0317,2022,Brgy B,Purok 1,23,1,2,16,5,Obese,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0318,2022,Brgy B,Purok 4,20,0,1,10,8,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0319,2022,Brgy B,Purok 1,33,2,3,14,7,Overweight,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0320,2022,Brgy B,Purok 1,22,3,5,14,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0321,2022,Brgy B,Purok 1,23,3,4,16,7,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Home,Family member,Normal,No
+R-0322,2022,Brgy B,Purok 3,29,2,3,9,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0323,2022,Brgy B,Purok 3,19,0,1,12,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0324,2022,Brgy B,Purok 3,31,1,2,16,5,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0325,2022,Brgy B,Purok 2,33,1,2,12,8,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0326,2022,Brgy B,Purok 3,19,0,2,15,6,Normal,Elevated,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0327,2022,Brgy B,Purok 2,26,0,1,11,9,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0328,2022,Brgy B,Purok 1,23,2,3,9,6,Obese,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0329,2022,Brgy B,Purok 2,33,3,4,11,4,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0330,2022,Brgy B,Purok 4,18,0,1,12,8,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0331,2022,Brgy B,Purok 2,28,4,5,10,7,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0332,2022,Brgy C,Purok 2,30,3,4,12,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0333,2022,Brgy C,Purok 4,31,4,5,16,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0334,2022,Brgy C,Purok 1,35,0,1,8,6,Obese,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0335,2022,Brgy C,Purok 1,23,0,1,15,6,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0336,2022,Brgy C,Purok 1,31,3,4,8,8,Overweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0337,2022,Brgy C,Purok 4,34,1,2,11,6,Normal,Elevated,No,Incomplete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0338,2022,Brgy C,Purok 4,33,3,4,13,6,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0339,2022,Brgy C,Purok 1,39,3,4,11,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0340,2022,Brgy C,Purok 4,27,1,2,14,4,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0341,2022,Brgy C,Purok 4,29,0,1,9,4,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Home,Family member,Low (<2500 g),No
+R-0342,2022,Brgy C,Purok 3,24,0,1,9,5,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0343,2022,Brgy C,Purok 1,31,3,4,12,7,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0344,2022,Brgy C,Purok 4,25,0,1,13,4,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0345,2022,Brgy C,Purok 2,19,0,1,18,4,Underweight,Normal,No,Incomplete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0346,2022,Brgy C,Purok 1,33,1,2,15,5,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0347,2022,Brgy C,Purok 2,33,0,1,14,5,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0348,2022,Brgy D,Purok 3,22,0,1,16,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0349,2022,Brgy D,Purok 3,25,0,1,18,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0350,2022,Brgy D,Purok 2,26,1,2,11,8,Normal,Elevated,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0351,2022,Brgy D,Purok 2,30,3,4,17,5,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0352,2022,Brgy D,Purok 1,21,0,1,13,5,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0353,2022,Brgy D,Purok 2,23,0,1,10,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0354,2022,Brgy D,Purok 2,35,2,3,10,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0355,2022,Brgy D,Purok 4,24,0,1,13,4,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0356,2022,Brgy D,Purok 2,33,1,2,18,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0357,2022,Brgy D,Purok 3,20,0,1,10,11,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0358,2022,Brgy D,Purok 3,22,2,3,11,5,Obese,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0359,2022,Brgy D,Purok 1,24,0,1,15,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0360,2022,Brgy D,Purok 3,36,4,6,17,4,Normal,High,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0361,2022,Brgy D,Purok 4,27,0,2,9,4,Obese,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0362,2022,Brgy D,Purok 3,23,0,1,10,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0363,2022,Brgy D,Purok 1,30,3,4,9,8,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0364,2022,Brgy D,Purok 2,20,0,1,11,5,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0365,2022,Brgy D,Purok 4,23,2,3,11,6,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0366,2022,Brgy D,Purok 1,31,3,4,14,7,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0367,2022,Brgy E,Purok 4,30,1,2,10,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0368,2022,Brgy E,Purok 1,15,0,1,15,9,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0369,2022,Brgy E,Purok 3,22,0,1,7,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0370,2022,Brgy E,Purok 2,33,5,6,13,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0371,2022,Brgy E,Purok 3,26,1,2,15,5,Normal,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0372,2022,Brgy E,Purok 4,30,2,3,11,7,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0373,2022,Brgy E,Purok 4,27,3,4,9,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0374,2022,Brgy E,Purok 2,39,2,3,11,8,Normal,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0375,2022,Brgy E,Purok 3,35,5,6,8,7,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0376,2022,Brgy E,Purok 3,27,1,2,13,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0377,2022,Brgy E,Purok 4,18,0,1,12,4,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0378,2022,Brgy E,Purok 4,27,0,1,12,5,Overweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,Yes
+R-0379,2022,Brgy E,Purok 1,17,0,1,18,4,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0380,2022,Brgy E,Purok 2,23,0,1,14,5,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0381,2022,Brgy F,Purok 4,15,0,1,14,4,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0382,2022,Brgy F,Purok 2,19,0,1,21,1,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0383,2022,Brgy F,Purok 4,30,3,4,13,6,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0384,2022,Brgy F,Purok 3,21,2,4,5,5,Overweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,Yes
+R-0385,2022,Brgy F,Purok 3,27,1,2,21,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0386,2022,Brgy F,Purok 2,29,2,4,9,9,Normal,Elevated,No,Complete,Yes,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0387,2022,Brgy F,Purok 2,42,3,4,19,4,Overweight,High,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Low (<2500 g),Yes
+R-0388,2022,Brgy F,Purok 1,32,3,5,20,2,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),No
+R-0389,2022,Brgy F,Purok 3,28,3,4,13,6,Overweight,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0390,2022,Brgy F,Purok 4,27,0,1,18,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0391,2022,Brgy F,Purok 2,22,3,4,17,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0392,2022,Brgy F,Purok 1,34,2,4,11,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0393,2022,Brgy G,Purok 3,24,3,4,6,7,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0394,2022,Brgy G,Purok 2,23,0,2,14,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0395,2022,Brgy G,Purok 3,28,0,1,11,5,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0396,2022,Brgy G,Purok 1,22,0,2,10,3,Normal,Normal,No,Complete,Yes,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0397,2022,Brgy G,Purok 3,23,0,1,8,6,Overweight,Elevated,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0398,2022,Brgy G,Purok 2,17,0,1,21,0,Underweight,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Nurse,Low (<2500 g),Yes
+R-0399,2022,Brgy G,Purok 2,28,2,3,14,8,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0400,2022,Brgy G,Purok 2,34,4,5,12,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0401,2022,Brgy G,Purok 4,15,0,1,15,4,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0402,2022,Brgy G,Purok 4,25,2,3,9,5,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,Yes
+R-0403,2022,Brgy G,Purok 4,34,2,3,15,4,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0404,2022,Brgy G,Purok 2,40,1,2,20,1,Overweight,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0405,2022,Brgy H,Purok 3,21,0,1,9,6,Normal,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0406,2022,Brgy H,Purok 1,17,0,1,20,4,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0407,2022,Brgy H,Purok 3,20,1,2,14,5,Normal,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0408,2022,Brgy H,Purok 3,27,1,2,17,3,Normal,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0409,2022,Brgy H,Purok 2,25,1,3,11,6,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0410,2022,Brgy H,Purok 3,20,1,2,4,6,Normal,Normal,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,No
+R-0411,2022,Brgy H,Purok 2,36,4,5,12,5,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0412,2022,Brgy H,Purok 3,25,2,3,14,7,Overweight,High,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0413,2022,Brgy H,Purok 2,22,0,1,13,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0414,2022,Brgy H,Purok 1,21,0,1,18,3,Normal,Normal,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0415,2022,Brgy H,Purok 4,31,1,2,10,6,Overweight,Normal,Yes,Complete,No,Far,Cesarean,Home,Hilot/TBA,Normal,No
+R-0416,2022,Brgy H,Purok 4,22,0,2,11,5,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0417,2022,Brgy H,Purok 2,28,0,1,19,1,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0418,2022,Brgy H,Purok 2,31,6,7,13,4,Normal,High,No,Complete,Yes,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0419,2022,Brgy H,Purok 1,30,3,4,16,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0420,2022,Brgy H,Purok 1,38,3,4,15,12,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0421,2022,Brgy H,Purok 1,34,1,2,17,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Family member,Low (<2500 g),Yes
+R-0422,2022,Brgy H,Purok 3,28,0,1,17,2,Normal,Normal,No,Incomplete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0423,2022,Brgy H,Purok 4,30,3,4,16,3,Overweight,High,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0424,2022,Brgy H,Purok 3,22,1,2,16,2,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0425,2022,Brgy I,Purok 3,37,2,3,18,2,Overweight,Elevated,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0426,2022,Brgy I,Purok 1,31,2,3,11,5,Normal,High,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0427,2022,Brgy I,Purok 1,36,4,5,16,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0428,2022,Brgy I,Purok 3,22,0,1,15,3,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0429,2022,Brgy I,Purok 2,22,1,2,13,6,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0430,2022,Brgy I,Purok 2,30,2,3,14,8,Normal,Normal,Yes,Incomplete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0431,2022,Brgy I,Purok 2,37,4,5,20,3,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Low (<2500 g),Yes
+R-0432,2022,Brgy I,Purok 3,28,3,4,15,7,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0433,2022,Brgy I,Purok 3,29,2,3,19,1,Normal,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0434,2022,Brgy I,Purok 2,22,2,3,10,9,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0435,2022,Brgy I,Purok 1,29,1,2,24,2,Normal,Elevated,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0436,2022,Brgy I,Purok 4,34,2,3,13,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0437,2022,Brgy I,Purok 2,30,2,4,11,6,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0438,2022,Brgy I,Purok 1,15,0,1,17,2,Obese,Normal,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0439,2022,Brgy J,Purok 4,32,6,7,15,3,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0440,2022,Brgy J,Purok 1,31,1,2,12,1,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0441,2022,Brgy J,Purok 3,15,0,1,27,4,Underweight,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0442,2022,Brgy J,Purok 1,15,0,1,15,4,Overweight,Elevated,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,No
+R-0443,2022,Brgy J,Purok 4,15,0,1,13,3,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0444,2022,Brgy J,Purok 4,30,0,1,21,4,Underweight,Normal,Yes,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0445,2022,Brgy J,Purok 1,36,2,3,20,0,Underweight,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0446,2022,Brgy J,Purok 3,35,2,3,15,2,Underweight,Elevated,Yes,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0447,2022,Brgy J,Purok 4,28,1,2,19,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0448,2022,Brgy J,Purok 4,27,2,3,17,4,Normal,High,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0449,2022,Brgy J,Purok 1,26,0,1,16,2,Normal,Normal,No,Complete,Yes,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0450,2022,Brgy J,Purok 3,32,4,5,24,4,Underweight,High,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0451,2022,Brgy J,Purok 1,22,0,1,12,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0452,2022,Brgy J,Purok 4,30,1,2,14,2,Overweight,High,Yes,Incomplete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0453,2022,Brgy J,Purok 1,16,0,1,14,7,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,Yes
+R-0454,2022,Brgy J,Purok 3,20,1,2,10,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0455,2022,Brgy J,Purok 3,21,0,1,12,5,Overweight,Elevated,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0456,2022,Brgy J,Purok 3,23,1,2,17,4,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0457,2023,Brgy A,Purok 2,23,1,2,12,6,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0458,2023,Brgy A,Purok 1,25,1,3,9,10,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0459,2023,Brgy A,Purok 1,30,1,2,9,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0460,2023,Brgy A,Purok 4,24,3,5,7,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0461,2023,Brgy A,Purok 4,22,0,1,10,7,Underweight,Elevated,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0462,2023,Brgy A,Purok 2,24,1,2,9,9,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0463,2023,Brgy A,Purok 2,31,1,2,10,10,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0464,2023,Brgy A,Purok 3,26,2,3,14,9,Normal,Normal,No,Incomplete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0465,2023,Brgy A,Purok 3,15,0,1,11,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0466,2023,Brgy B,Purok 2,23,0,1,8,6,Obese,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0467,2023,Brgy B,Purok 2,30,4,5,14,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0468,2023,Brgy B,Purok 1,31,0,1,15,6,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0469,2023,Brgy B,Purok 1,31,4,5,16,3,Normal,Normal,No,Incomplete,Yes,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0470,2023,Brgy B,Purok 4,31,1,2,10,8,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0471,2023,Brgy B,Purok 2,24,1,2,14,8,Normal,Elevated,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0472,2023,Brgy B,Purok 2,20,0,1,15,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0473,2023,Brgy B,Purok 2,20,0,1,11,2,Overweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0474,2023,Brgy B,Purok 1,22,0,2,10,9,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0475,2023,Brgy B,Purok 4,24,0,1,6,9,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0476,2023,Brgy B,Purok 1,27,2,3,8,7,Overweight,Normal,Yes,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0477,2023,Brgy B,Purok 2,24,0,1,20,2,Normal,High,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0478,2023,Brgy B,Purok 1,19,0,1,13,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0479,2023,Brgy B,Purok 4,28,1,3,13,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0480,2023,Brgy B,Purok 4,25,0,1,6,10,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0481,2023,Brgy B,Purok 3,41,5,6,14,9,Normal,Elevated,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0482,2023,Brgy B,Purok 4,32,1,3,11,4,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0483,2023,Brgy B,Purok 2,32,3,4,15,9,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0484,2023,Brgy B,Purok 2,26,2,3,8,7,Obese,High,No,Complete,Yes,Near,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0485,2023,Brgy B,Purok 4,33,2,4,13,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0486,2023,Brgy C,Purok 3,34,0,1,19,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0487,2023,Brgy C,Purok 4,25,0,1,10,5,Normal,Elevated,No,Incomplete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0488,2023,Brgy C,Purok 4,24,0,1,11,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0489,2023,Brgy C,Purok 3,27,0,1,12,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0490,2023,Brgy C,Purok 3,25,0,1,11,4,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0491,2023,Brgy C,Purok 2,33,4,6,10,4,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0492,2023,Brgy C,Purok 4,28,1,2,11,7,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0493,2023,Brgy C,Purok 4,38,4,5,10,10,Overweight,Normal,No,Complete,No,Near,Cesarean,Home,Hilot/TBA,Normal,No
+R-0494,2023,Brgy D,Purok 1,23,0,1,18,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0495,2023,Brgy D,Purok 2,15,0,1,13,5,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0496,2023,Brgy D,Purok 3,27,1,3,9,10,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0497,2023,Brgy D,Purok 1,38,3,4,11,9,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0498,2023,Brgy D,Purok 2,30,4,5,17,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0499,2023,Brgy D,Purok 1,29,1,2,18,5,Overweight,High,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0500,2023,Brgy D,Purok 3,22,0,1,18,6,Normal,Elevated,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0501,2023,Brgy D,Purok 3,33,2,3,9,7,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,Yes
+R-0502,2023,Brgy D,Purok 2,23,0,1,15,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0503,2023,Brgy D,Purok 2,34,4,5,12,7,Normal,Normal,No,Complete,Yes,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0504,2023,Brgy D,Purok 3,32,2,3,6,6,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0505,2023,Brgy E,Purok 4,31,6,8,9,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0506,2023,Brgy E,Purok 3,33,1,2,7,7,Obese,High,Yes,Incomplete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0507,2023,Brgy E,Purok 2,28,1,3,13,6,Obese,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0508,2023,Brgy E,Purok 4,20,0,1,18,4,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0509,2023,Brgy E,Purok 4,27,1,2,11,6,Normal,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,No
+R-0510,2023,Brgy E,Purok 3,34,2,3,5,8,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0511,2023,Brgy E,Purok 2,24,1,2,18,7,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0512,2023,Brgy E,Purok 4,33,1,2,17,4,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0513,2023,Brgy E,Purok 3,28,0,1,6,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0514,2023,Brgy E,Purok 1,36,3,4,4,3,Normal,High,Yes,Complete,No,Moderate,Cesarean,Health facility,Midwife,Low (<2500 g),Yes
+R-0515,2023,Brgy E,Purok 2,28,4,5,14,3,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0516,2023,Brgy E,Purok 4,25,0,1,17,5,Normal,Elevated,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0517,2023,Brgy E,Purok 4,23,0,1,11,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0518,2023,Brgy E,Purok 1,21,2,3,9,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0519,2023,Brgy E,Purok 4,23,1,3,8,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0520,2023,Brgy E,Purok 1,30,1,3,8,11,Overweight,Elevated,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0521,2023,Brgy E,Purok 3,32,3,4,13,7,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0522,2023,Brgy E,Purok 1,35,1,2,13,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0523,2023,Brgy E,Purok 1,38,4,5,12,4,Underweight,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0524,2023,Brgy E,Purok 4,22,0,1,17,4,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0525,2023,Brgy E,Purok 2,27,2,3,10,7,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0526,2023,Brgy F,Purok 1,35,0,1,10,4,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,Yes
+R-0527,2023,Brgy F,Purok 3,25,1,2,12,7,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0528,2023,Brgy F,Purok 3,28,1,2,9,4,Normal,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0529,2023,Brgy F,Purok 1,15,0,1,14,4,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,Yes
+R-0530,2023,Brgy F,Purok 4,34,1,2,13,6,Underweight,High,Yes,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0531,2023,Brgy F,Purok 3,22,1,2,11,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0532,2023,Brgy F,Purok 2,27,3,5,15,6,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Home,Family member,Normal,No
+R-0533,2023,Brgy F,Purok 2,33,1,2,13,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0534,2023,Brgy F,Purok 1,30,2,3,17,4,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Family member,Low (<2500 g),No
+R-0535,2023,Brgy F,Purok 3,36,3,5,11,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0536,2023,Brgy F,Purok 3,24,0,1,12,6,Normal,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0537,2023,Brgy F,Purok 4,33,2,4,15,6,Obese,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0538,2023,Brgy F,Purok 4,31,1,2,19,6,Overweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,Yes
+R-0539,2023,Brgy F,Purok 3,17,0,1,15,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0540,2023,Brgy F,Purok 4,20,1,2,11,6,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Low (<2500 g),Yes
+R-0541,2023,Brgy F,Purok 2,30,1,2,13,8,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0542,2023,Brgy F,Purok 4,24,0,1,13,5,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0543,2023,Brgy F,Purok 4,23,1,2,15,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0544,2023,Brgy G,Purok 3,26,1,2,12,5,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0545,2023,Brgy G,Purok 1,43,4,5,18,2,Normal,Normal,No,Complete,Yes,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0546,2023,Brgy G,Purok 3,24,0,1,14,2,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0547,2023,Brgy G,Purok 2,35,2,3,15,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0548,2023,Brgy G,Purok 2,20,0,1,16,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0549,2023,Brgy G,Purok 1,27,0,2,13,5,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0550,2023,Brgy G,Purok 1,26,0,2,9,6,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0551,2023,Brgy G,Purok 2,21,0,1,9,3,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0552,2023,Brgy G,Purok 4,33,1,3,16,4,Overweight,Elevated,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0553,2023,Brgy G,Purok 2,24,1,2,14,4,Underweight,Elevated,Yes,Incomplete,Yes,Moderate,Cesarean,Health facility,Physician,Normal,Yes
+R-0554,2023,Brgy G,Purok 2,16,0,2,14,4,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0555,2023,Brgy G,Purok 2,34,2,3,15,3,Overweight,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Physician,Normal,No
+R-0556,2023,Brgy G,Purok 1,22,0,1,13,5,Obese,Normal,No,Complete,No,Moderate,Cesarean,Home,Hilot/TBA,Normal,No
+R-0557,2023,Brgy G,Purok 2,39,5,6,15,3,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0558,2023,Brgy G,Purok 4,31,2,3,13,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0559,2023,Brgy G,Purok 1,26,1,2,12,4,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0560,2023,Brgy G,Purok 1,20,0,1,15,4,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0561,2023,Brgy G,Purok 3,31,1,2,10,5,Normal,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0562,2023,Brgy G,Purok 4,19,0,2,18,5,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0563,2023,Brgy G,Purok 1,25,2,3,13,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0564,2023,Brgy H,Purok 3,16,0,1,17,7,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0565,2023,Brgy H,Purok 2,24,4,5,18,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0566,2023,Brgy H,Purok 2,35,2,3,17,6,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0567,2023,Brgy H,Purok 4,21,0,1,12,7,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0568,2023,Brgy H,Purok 1,28,1,3,13,7,Underweight,High,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0569,2023,Brgy H,Purok 2,35,5,6,14,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0570,2023,Brgy H,Purok 1,29,0,1,21,0,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0571,2023,Brgy H,Purok 1,18,0,1,17,6,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0572,2023,Brgy H,Purok 3,38,0,1,10,4,Underweight,High,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0573,2023,Brgy H,Purok 1,20,1,2,14,4,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0574,2023,Brgy H,Purok 1,23,3,4,21,3,Normal,Elevated,Yes,Incomplete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0575,2023,Brgy H,Purok 2,32,2,3,10,6,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0576,2023,Brgy H,Purok 4,21,1,2,10,8,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0577,2023,Brgy H,Purok 2,37,2,3,9,8,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0578,2023,Brgy H,Purok 4,16,0,1,21,2,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0579,2023,Brgy H,Purok 2,21,0,1,14,9,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0580,2023,Brgy H,Purok 3,22,1,3,9,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0581,2023,Brgy H,Purok 1,25,0,1,17,3,Underweight,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0582,2023,Brgy H,Purok 1,28,2,3,14,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0583,2023,Brgy H,Purok 2,20,0,1,21,2,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0584,2023,Brgy H,Purok 1,31,5,6,19,2,Overweight,High,No,Incomplete,No,Far,Cesarean,Health facility,Physician,Normal,No
+R-0585,2023,Brgy H,Purok 4,24,2,3,18,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0586,2023,Brgy I,Purok 3,37,6,7,18,4,Overweight,Normal,Yes,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0587,2023,Brgy I,Purok 3,30,2,4,8,8,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0588,2023,Brgy I,Purok 4,36,2,3,13,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0589,2023,Brgy I,Purok 3,24,2,3,17,6,Obese,High,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0590,2023,Brgy I,Purok 4,19,1,2,15,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0591,2023,Brgy I,Purok 4,36,5,6,14,3,Normal,Normal,No,Complete,Yes,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0592,2023,Brgy I,Purok 1,30,2,3,15,3,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0593,2023,Brgy I,Purok 2,15,0,1,12,7,Underweight,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0594,2023,Brgy I,Purok 2,18,0,1,15,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0595,2023,Brgy I,Purok 4,41,3,4,14,3,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0596,2023,Brgy I,Purok 2,28,1,2,15,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0597,2023,Brgy I,Purok 2,30,2,3,16,5,Normal,Normal,No,Complete,Yes,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0598,2023,Brgy I,Purok 3,29,4,5,18,0,Overweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0599,2023,Brgy I,Purok 2,32,1,2,16,3,Obese,Normal,No,Complete,Yes,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0600,2023,Brgy I,Purok 1,25,1,2,17,4,Normal,Normal,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,No
+R-0601,2023,Brgy I,Purok 4,18,0,1,20,3,Underweight,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0602,2023,Brgy I,Purok 2,32,3,4,16,7,Overweight,Elevated,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0603,2023,Brgy J,Purok 2,21,0,1,16,5,Normal,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0604,2023,Brgy J,Purok 3,24,0,2,13,5,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0605,2023,Brgy J,Purok 3,30,0,1,17,0,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0606,2023,Brgy J,Purok 1,15,0,1,17,7,Overweight,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0607,2023,Brgy J,Purok 2,15,0,1,13,4,Normal,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0608,2023,Brgy J,Purok 3,26,0,1,17,4,Overweight,Elevated,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0609,2023,Brgy J,Purok 3,18,0,1,14,5,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0610,2023,Brgy J,Purok 1,25,0,1,21,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0611,2023,Brgy J,Purok 2,31,4,5,18,3,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0612,2023,Brgy J,Purok 2,26,0,1,15,4,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0613,2023,Brgy J,Purok 1,27,2,3,12,6,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0614,2023,Brgy J,Purok 1,37,3,4,11,3,Overweight,Normal,Yes,Incomplete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0615,2023,Brgy J,Purok 3,44,3,4,21,1,Normal,Elevated,No,Incomplete,No,Far,Cesarean,Health facility,Physician,Normal,No
+R-0616,2023,Brgy J,Purok 1,25,0,1,15,5,Normal,High,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0617,2024,Brgy A,Purok 3,25,1,2,10,4,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0618,2024,Brgy A,Purok 2,24,1,3,8,6,Overweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0619,2024,Brgy A,Purok 3,21,0,2,12,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0620,2024,Brgy A,Purok 3,22,0,1,12,6,Obese,Normal,No,Complete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0621,2024,Brgy A,Purok 2,15,0,1,10,7,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0622,2024,Brgy A,Purok 1,19,0,1,12,5,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0623,2024,Brgy A,Purok 4,21,0,1,13,8,Obese,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0624,2024,Brgy A,Purok 2,27,0,2,5,8,Underweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Low (<2500 g),Yes
+R-0625,2024,Brgy A,Purok 2,26,0,1,4,7,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0626,2024,Brgy A,Purok 2,35,2,3,11,7,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0627,2024,Brgy A,Purok 3,24,0,1,8,9,Normal,High,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0628,2024,Brgy A,Purok 3,30,0,1,10,7,Overweight,High,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0629,2024,Brgy A,Purok 2,33,2,3,11,6,Overweight,Normal,Yes,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0630,2024,Brgy A,Purok 2,17,0,1,17,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0631,2024,Brgy B,Purok 2,15,0,2,17,4,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0632,2024,Brgy B,Purok 4,27,0,1,18,3,Overweight,Normal,No,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0633,2024,Brgy B,Purok 1,23,1,2,13,3,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Low (<2500 g),No
+R-0634,2024,Brgy B,Purok 2,27,1,2,16,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0635,2024,Brgy B,Purok 2,24,0,1,15,7,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0636,2024,Brgy B,Purok 1,25,1,2,13,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0637,2024,Brgy B,Purok 4,24,0,1,10,7,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0638,2024,Brgy B,Purok 2,25,1,2,9,6,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0639,2024,Brgy B,Purok 1,17,0,1,16,3,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0640,2024,Brgy B,Purok 1,27,5,6,17,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0641,2024,Brgy B,Purok 2,26,1,2,7,10,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0642,2024,Brgy B,Purok 4,23,0,1,9,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0643,2024,Brgy B,Purok 3,31,1,2,15,4,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,Yes
+R-0644,2024,Brgy B,Purok 2,27,0,1,17,4,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0645,2024,Brgy B,Purok 3,24,1,2,15,10,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0646,2024,Brgy B,Purok 3,17,0,1,12,8,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0647,2024,Brgy B,Purok 4,24,0,1,15,3,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0648,2024,Brgy B,Purok 2,21,1,2,7,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0649,2024,Brgy B,Purok 3,22,0,1,13,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0650,2024,Brgy B,Purok 3,34,2,3,12,4,Obese,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0651,2024,Brgy B,Purok 2,15,0,1,11,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0652,2024,Brgy B,Purok 1,20,0,1,6,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0653,2024,Brgy B,Purok 3,25,1,2,12,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0654,2024,Brgy C,Purok 2,24,6,8,10,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0655,2024,Brgy C,Purok 3,23,0,1,14,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0656,2024,Brgy C,Purok 4,28,3,5,5,9,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0657,2024,Brgy C,Purok 3,25,2,3,15,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0658,2024,Brgy C,Purok 3,30,0,2,11,7,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0659,2024,Brgy C,Purok 4,28,1,2,15,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0660,2024,Brgy C,Purok 2,34,1,2,13,6,Overweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0661,2024,Brgy C,Purok 2,26,0,1,14,6,Overweight,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0662,2024,Brgy C,Purok 2,27,1,2,14,5,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0663,2024,Brgy C,Purok 2,28,4,5,11,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0664,2024,Brgy C,Purok 4,27,1,2,12,4,Normal,Elevated,No,Incomplete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0665,2024,Brgy C,Purok 2,28,1,2,9,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0666,2024,Brgy C,Purok 4,42,0,1,12,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0667,2024,Brgy C,Purok 4,32,2,3,11,7,Normal,Normal,Yes,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0668,2024,Brgy C,Purok 1,19,0,1,19,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0669,2024,Brgy C,Purok 1,31,2,3,9,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0670,2024,Brgy C,Purok 4,40,2,4,6,8,Underweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0671,2024,Brgy C,Purok 2,16,0,2,13,6,Underweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0672,2024,Brgy D,Purok 4,31,4,5,16,7,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0673,2024,Brgy D,Purok 4,24,1,3,11,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0674,2024,Brgy D,Purok 4,30,2,3,16,3,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0675,2024,Brgy D,Purok 1,28,2,3,15,7,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0676,2024,Brgy D,Purok 1,15,0,1,14,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0677,2024,Brgy D,Purok 2,26,0,2,13,5,Normal,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0678,2024,Brgy D,Purok 3,26,0,1,11,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0679,2024,Brgy E,Purok 2,15,0,2,15,5,Overweight,Normal,Yes,Incomplete,No,Moderate,Cesarean,Health facility,Nurse,Low (<2500 g),Yes
+R-0680,2024,Brgy E,Purok 4,31,3,4,14,4,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0681,2024,Brgy E,Purok 2,36,0,1,15,4,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Low (<2500 g),No
+R-0682,2024,Brgy E,Purok 4,31,1,2,10,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0683,2024,Brgy E,Purok 3,27,2,3,8,10,Underweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0684,2024,Brgy E,Purok 4,25,1,2,15,8,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0685,2024,Brgy E,Purok 1,23,2,3,15,5,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0686,2024,Brgy E,Purok 1,20,0,1,9,7,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0687,2024,Brgy E,Purok 1,27,1,2,12,6,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0688,2024,Brgy E,Purok 2,25,0,1,12,5,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0689,2024,Brgy E,Purok 2,31,2,3,12,4,Normal,Elevated,No,Incomplete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0690,2024,Brgy E,Purok 2,38,2,3,11,6,Underweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0691,2024,Brgy E,Purok 1,31,1,2,14,6,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0692,2024,Brgy E,Purok 1,22,0,1,20,3,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0693,2024,Brgy E,Purok 4,22,2,4,17,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0694,2024,Brgy E,Purok 4,21,0,1,16,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0695,2024,Brgy E,Purok 1,44,6,7,13,5,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0696,2024,Brgy E,Purok 3,22,0,1,15,3,Normal,High,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0697,2024,Brgy E,Purok 1,19,0,1,16,3,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0698,2024,Brgy E,Purok 3,31,3,4,10,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0699,2024,Brgy F,Purok 2,24,1,2,13,8,Obese,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0700,2024,Brgy F,Purok 4,22,1,2,16,6,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0701,2024,Brgy F,Purok 4,38,2,4,14,6,Overweight,Normal,No,Complete,Yes,Moderate,Normal vaginal,Home,Family member,Normal,No
+R-0702,2024,Brgy F,Purok 3,28,2,4,8,8,Normal,Normal,No,Incomplete,No,Moderate,Cesarean,Health facility,Nurse,Normal,No
+R-0703,2024,Brgy F,Purok 1,18,0,1,18,5,Underweight,Elevated,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0704,2024,Brgy F,Purok 4,34,4,5,16,1,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0705,2024,Brgy F,Purok 4,32,2,3,11,4,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0706,2024,Brgy F,Purok 4,30,5,6,13,6,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0707,2024,Brgy F,Purok 2,22,1,2,12,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0708,2024,Brgy F,Purok 2,32,0,1,9,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0709,2024,Brgy F,Purok 4,18,0,1,14,3,Normal,Normal,Yes,Incomplete,No,Moderate,Cesarean,Health facility,Midwife,Low (<2500 g),Yes
+R-0710,2024,Brgy F,Purok 2,23,1,2,17,4,Obese,Elevated,No,Incomplete,No,Moderate,Cesarean,Health facility,Physician,Normal,No
+R-0711,2024,Brgy G,Purok 1,22,1,2,19,6,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0712,2024,Brgy G,Purok 2,21,3,4,14,5,Obese,Normal,No,Incomplete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Low (<2500 g),No
+R-0713,2024,Brgy G,Purok 4,32,0,1,11,8,Overweight,Normal,Yes,Incomplete,Yes,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0714,2024,Brgy G,Purok 3,33,1,3,15,1,Obese,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0715,2024,Brgy G,Purok 4,32,4,5,8,8,Obese,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0716,2024,Brgy G,Purok 4,36,2,4,14,5,Overweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0717,2024,Brgy G,Purok 2,23,0,1,15,4,Underweight,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0718,2024,Brgy G,Purok 3,42,8,9,12,6,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0719,2024,Brgy G,Purok 1,33,5,6,13,5,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,Yes
+R-0720,2024,Brgy G,Purok 1,32,2,3,12,4,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0721,2024,Brgy G,Purok 2,26,0,2,12,5,Normal,Normal,No,Incomplete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0722,2024,Brgy G,Purok 2,24,4,5,10,8,Overweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0723,2024,Brgy G,Purok 2,39,1,2,15,7,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0724,2024,Brgy G,Purok 2,30,1,2,18,8,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0725,2024,Brgy G,Purok 1,15,0,1,16,5,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0726,2024,Brgy G,Purok 4,34,2,3,14,5,Obese,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0727,2024,Brgy G,Purok 2,23,0,1,16,5,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0728,2024,Brgy G,Purok 1,32,4,5,12,7,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0729,2024,Brgy G,Purok 1,32,1,3,20,3,Normal,High,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0730,2024,Brgy G,Purok 3,39,4,5,8,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0731,2024,Brgy G,Purok 4,25,0,1,13,6,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0732,2024,Brgy H,Purok 2,24,0,1,17,4,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0733,2024,Brgy H,Purok 4,28,2,3,22,0,Obese,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0734,2024,Brgy H,Purok 4,16,0,1,14,6,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0735,2024,Brgy H,Purok 4,16,0,1,22,0,Normal,High,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0736,2024,Brgy H,Purok 1,25,2,4,18,4,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0737,2024,Brgy H,Purok 3,22,1,2,5,8,Normal,Elevated,No,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0738,2024,Brgy H,Purok 2,31,0,1,19,7,Obese,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0739,2024,Brgy H,Purok 2,23,0,1,15,6,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0740,2024,Brgy H,Purok 3,30,4,5,12,7,Normal,Normal,Yes,Complete,Yes,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0741,2024,Brgy H,Purok 1,26,2,3,12,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0742,2024,Brgy I,Purok 4,21,1,2,17,2,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0743,2024,Brgy I,Purok 3,21,1,2,13,0,Obese,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0744,2024,Brgy I,Purok 3,32,0,1,18,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0745,2024,Brgy I,Purok 3,21,0,1,11,8,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0746,2024,Brgy I,Purok 4,21,0,1,11,7,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0747,2024,Brgy I,Purok 2,25,2,3,13,3,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Home,Family member,Normal,No
+R-0748,2024,Brgy I,Purok 3,26,1,2,15,3,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0749,2024,Brgy I,Purok 3,29,2,4,10,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Low (<2500 g),No
+R-0750,2024,Brgy I,Purok 2,32,2,3,14,8,Normal,Normal,Yes,Complete,No,Far,Cesarean,Health facility,Midwife,Normal,No
+R-0751,2024,Brgy I,Purok 1,33,2,3,13,1,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0752,2024,Brgy I,Purok 4,25,1,2,13,4,Underweight,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0753,2024,Brgy I,Purok 3,22,1,2,16,4,Overweight,Elevated,No,Incomplete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0754,2024,Brgy I,Purok 3,26,0,1,15,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0755,2024,Brgy I,Purok 1,26,1,2,17,8,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0756,2024,Brgy I,Purok 4,43,3,4,15,2,Underweight,Elevated,No,Complete,No,Far,Cesarean,Health facility,Nurse,Low (<2500 g),Yes
+R-0757,2024,Brgy I,Purok 3,28,1,2,17,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0758,2024,Brgy I,Purok 3,35,2,4,10,10,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0759,2024,Brgy I,Purok 3,31,4,5,16,6,Normal,Normal,Yes,Incomplete,Yes,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0760,2024,Brgy I,Purok 4,29,6,8,11,7,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0761,2024,Brgy I,Purok 1,24,1,2,13,3,Normal,Elevated,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0762,2024,Brgy J,Purok 2,27,1,2,20,5,Overweight,Normal,Yes,Complete,Yes,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0763,2024,Brgy J,Purok 1,26,3,4,17,7,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0764,2024,Brgy J,Purok 1,29,2,3,12,6,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0765,2024,Brgy J,Purok 3,20,0,1,15,4,Overweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0766,2024,Brgy J,Purok 4,20,0,1,22,5,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0767,2024,Brgy J,Purok 4,21,0,1,20,7,Underweight,High,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0768,2024,Brgy J,Purok 4,32,2,4,13,1,Normal,High,No,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0769,2024,Brgy J,Purok 2,38,4,5,13,3,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0770,2024,Brgy J,Purok 1,18,0,1,19,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0771,2024,Brgy J,Purok 4,34,3,4,22,2,Normal,High,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0772,2024,Brgy J,Purok 4,24,2,3,15,2,Normal,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0773,2024,Brgy J,Purok 4,29,1,2,18,2,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0774,2024,Brgy J,Purok 3,34,3,4,14,3,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0775,2025,Brgy A,Purok 3,33,1,2,13,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0776,2025,Brgy A,Purok 2,27,0,1,10,8,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0777,2025,Brgy A,Purok 3,29,0,1,8,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0778,2025,Brgy A,Purok 1,26,0,1,11,9,Overweight,High,No,Complete,Yes,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0779,2025,Brgy A,Purok 2,32,6,7,11,9,Overweight,High,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0780,2025,Brgy A,Purok 4,21,1,2,10,5,Overweight,Normal,No,Incomplete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0781,2025,Brgy A,Purok 3,29,3,5,15,5,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0782,2025,Brgy A,Purok 2,32,2,3,17,7,Underweight,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0783,2025,Brgy A,Purok 1,36,1,2,6,6,Underweight,Elevated,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0784,2025,Brgy A,Purok 2,23,0,1,13,5,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0785,2025,Brgy A,Purok 1,30,3,4,11,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0786,2025,Brgy A,Purok 4,25,1,2,12,5,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Physician,Normal,No
+R-0787,2025,Brgy A,Purok 4,29,1,3,11,10,Overweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0788,2025,Brgy A,Purok 2,30,1,2,11,8,Obese,High,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0789,2025,Brgy A,Purok 1,17,0,2,13,4,Normal,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0790,2025,Brgy A,Purok 2,27,1,3,17,4,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0791,2025,Brgy A,Purok 4,23,0,1,14,3,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0792,2025,Brgy A,Purok 4,26,1,2,4,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0793,2025,Brgy A,Purok 4,27,2,3,10,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0794,2025,Brgy A,Purok 1,37,4,5,15,6,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0795,2025,Brgy A,Purok 2,28,4,5,12,5,Underweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0796,2025,Brgy A,Purok 1,28,1,2,9,9,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0797,2025,Brgy A,Purok 4,34,3,4,10,6,Obese,Normal,No,Incomplete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0798,2025,Brgy A,Purok 1,24,0,1,11,7,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0799,2025,Brgy B,Purok 2,31,2,3,12,6,Overweight,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0800,2025,Brgy B,Purok 1,33,1,2,9,9,Normal,Elevated,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0801,2025,Brgy B,Purok 4,34,0,2,11,9,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0802,2025,Brgy B,Purok 1,23,4,5,11,4,Normal,Elevated,No,Complete,Yes,Near,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0803,2025,Brgy B,Purok 4,39,3,4,12,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0804,2025,Brgy B,Purok 3,26,0,1,13,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0805,2025,Brgy B,Purok 2,36,3,5,14,2,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0806,2025,Brgy B,Purok 2,29,1,3,11,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0807,2025,Brgy B,Purok 3,35,4,5,13,7,Underweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0808,2025,Brgy B,Purok 1,16,0,1,18,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0809,2025,Brgy B,Purok 4,22,0,1,8,7,Normal,High,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0810,2025,Brgy B,Purok 3,21,0,1,10,6,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0811,2025,Brgy B,Purok 1,23,1,3,10,6,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0812,2025,Brgy B,Purok 1,42,3,4,15,7,Overweight,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0813,2025,Brgy B,Purok 4,31,3,4,13,5,Normal,High,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0814,2025,Brgy B,Purok 2,27,3,4,17,4,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0815,2025,Brgy B,Purok 2,31,0,1,10,7,Normal,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0816,2025,Brgy B,Purok 4,21,0,1,14,6,Normal,Normal,No,Complete,No,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0817,2025,Brgy B,Purok 4,18,0,1,4,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0818,2025,Brgy B,Purok 1,27,2,3,11,10,Normal,Normal,No,Complete,Yes,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0819,2025,Brgy B,Purok 1,15,0,1,9,9,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0820,2025,Brgy B,Purok 2,27,1,2,12,6,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0821,2025,Brgy B,Purok 1,35,1,2,9,9,Normal,High,No,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0822,2025,Brgy B,Purok 4,22,0,1,15,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0823,2025,Brgy B,Purok 4,34,1,2,12,6,Obese,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0824,2025,Brgy B,Purok 1,29,3,4,8,10,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0825,2025,Brgy B,Purok 4,22,0,1,13,8,Underweight,Normal,No,Complete,Yes,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0826,2025,Brgy B,Purok 3,23,0,1,12,8,Overweight,Normal,No,Incomplete,Yes,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0827,2025,Brgy B,Purok 2,33,5,6,13,4,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0828,2025,Brgy B,Purok 2,37,3,4,15,7,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Low (<2500 g),No
+R-0829,2025,Brgy B,Purok 4,27,1,2,10,8,Obese,High,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0830,2025,Brgy B,Purok 1,32,2,3,9,7,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0831,2025,Brgy B,Purok 4,25,1,2,11,11,Normal,Normal,Yes,Incomplete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0832,2025,Brgy C,Purok 3,41,5,6,10,6,Underweight,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0833,2025,Brgy C,Purok 2,29,1,2,12,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0834,2025,Brgy C,Purok 2,26,1,2,11,6,Underweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0835,2025,Brgy C,Purok 2,24,0,1,12,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0836,2025,Brgy C,Purok 1,26,0,1,10,6,Normal,Elevated,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0837,2025,Brgy C,Purok 2,29,2,3,4,8,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0838,2025,Brgy C,Purok 1,22,0,1,12,5,Overweight,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0839,2025,Brgy C,Purok 1,30,1,2,17,3,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0840,2025,Brgy C,Purok 2,44,4,5,11,4,Normal,Normal,Yes,Complete,Yes,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0841,2025,Brgy C,Purok 1,21,2,3,17,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Nurse,Normal,No
+R-0842,2025,Brgy C,Purok 2,36,3,4,12,11,Obese,Normal,No,Complete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0843,2025,Brgy C,Purok 1,33,3,4,10,4,Normal,Normal,Yes,Incomplete,No,Near,Cesarean,Health facility,Midwife,Normal,No
+R-0844,2025,Brgy C,Purok 1,26,1,2,12,5,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0845,2025,Brgy C,Purok 2,21,0,2,13,7,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0846,2025,Brgy C,Purok 2,27,0,1,15,8,Normal,Normal,No,Incomplete,No,Near,Cesarean,Health facility,Nurse,Normal,No
+R-0847,2025,Brgy C,Purok 4,29,1,2,15,7,Obese,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0848,2025,Brgy C,Purok 1,29,0,1,10,6,Underweight,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0849,2025,Brgy C,Purok 2,28,2,3,12,4,Normal,Normal,Yes,Complete,No,Near,Normal vaginal,Health facility,Physician,Normal,No
+R-0850,2025,Brgy C,Purok 1,21,0,1,15,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0851,2025,Brgy C,Purok 3,25,0,1,13,6,Normal,Normal,No,Complete,No,Near,Normal vaginal,Health facility,Midwife,Normal,No
+R-0852,2025,Brgy D,Purok 1,24,2,3,12,4,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0853,2025,Brgy D,Purok 2,26,1,2,15,6,Normal,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Low (<2500 g),No
+R-0854,2025,Brgy D,Purok 4,25,1,2,12,8,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0855,2025,Brgy D,Purok 3,17,0,1,11,6,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0856,2025,Brgy D,Purok 3,31,4,5,5,7,Underweight,Normal,No,Complete,Yes,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0857,2025,Brgy D,Purok 4,19,0,1,5,8,Overweight,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0858,2025,Brgy D,Purok 2,28,2,3,17,5,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0859,2025,Brgy D,Purok 1,23,1,2,17,5,Underweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Nurse,Normal,Yes
+R-0860,2025,Brgy D,Purok 3,35,1,3,13,9,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0861,2025,Brgy D,Purok 1,29,1,2,10,7,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0862,2025,Brgy D,Purok 4,30,0,1,12,6,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0863,2025,Brgy D,Purok 1,24,0,1,11,6,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),No
+R-0864,2025,Brgy E,Purok 4,31,2,3,15,5,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0865,2025,Brgy E,Purok 2,28,2,4,14,7,Normal,High,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0866,2025,Brgy E,Purok 2,37,7,8,19,5,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0867,2025,Brgy E,Purok 3,30,3,4,13,5,Underweight,Elevated,No,Complete,Yes,Moderate,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0868,2025,Brgy E,Purok 1,32,1,2,15,4,Normal,Elevated,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0869,2025,Brgy E,Purok 2,32,4,5,9,8,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0870,2025,Brgy E,Purok 1,28,3,4,9,9,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0871,2025,Brgy E,Purok 1,32,2,3,12,5,Normal,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0872,2025,Brgy E,Purok 4,43,1,2,13,5,Obese,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0873,2025,Brgy E,Purok 1,19,0,1,15,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0874,2025,Brgy E,Purok 3,29,0,1,10,7,Normal,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0875,2025,Brgy E,Purok 1,27,1,2,12,5,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0876,2025,Brgy E,Purok 1,33,2,3,11,7,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Family member,Normal,No
+R-0877,2025,Brgy E,Purok 2,24,1,2,12,6,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0878,2025,Brgy E,Purok 1,18,0,1,15,8,Normal,Elevated,Yes,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0879,2025,Brgy E,Purok 2,22,1,2,12,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0880,2025,Brgy F,Purok 1,24,2,3,14,7,Underweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0881,2025,Brgy F,Purok 2,28,1,2,13,5,Normal,Elevated,No,Complete,Yes,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0882,2025,Brgy F,Purok 4,21,0,1,12,6,Normal,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0883,2025,Brgy F,Purok 2,29,1,3,8,8,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0884,2025,Brgy F,Purok 2,19,0,1,13,5,Normal,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0885,2025,Brgy F,Purok 4,21,0,2,11,5,Normal,Normal,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0886,2025,Brgy F,Purok 3,19,0,1,14,8,Obese,Normal,No,Incomplete,Yes,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0887,2025,Brgy F,Purok 1,18,0,1,17,4,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0888,2025,Brgy F,Purok 4,19,0,2,19,5,Overweight,Normal,No,Complete,No,Moderate,Cesarean,Health facility,Midwife,Normal,No
+R-0889,2025,Brgy F,Purok 3,31,2,3,13,5,Overweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0890,2025,Brgy F,Purok 1,31,1,2,20,5,Underweight,Elevated,Yes,Incomplete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0891,2025,Brgy F,Purok 4,17,0,1,16,4,Overweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,No
+R-0892,2025,Brgy F,Purok 1,24,1,2,19,2,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Family member,Normal,No
+R-0893,2025,Brgy G,Purok 3,22,0,1,11,7,Normal,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0894,2025,Brgy G,Purok 2,34,2,4,9,6,Normal,Normal,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0895,2025,Brgy G,Purok 2,23,0,1,20,5,Obese,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0896,2025,Brgy G,Purok 3,27,3,4,13,5,Normal,Normal,No,Incomplete,Yes,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0897,2025,Brgy G,Purok 4,25,1,3,17,4,Overweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Low (<2500 g),Yes
+R-0898,2025,Brgy G,Purok 2,16,0,1,18,5,Normal,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0899,2025,Brgy G,Purok 3,30,2,3,12,8,Overweight,Normal,No,Complete,Yes,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0900,2025,Brgy G,Purok 3,39,2,3,10,6,Obese,High,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0901,2025,Brgy G,Purok 4,28,1,2,18,7,Underweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0902,2025,Brgy G,Purok 2,30,0,1,16,7,Underweight,Normal,Yes,Complete,No,Moderate,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0903,2025,Brgy H,Purok 3,25,1,2,14,6,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0904,2025,Brgy H,Purok 2,24,2,3,19,4,Overweight,Normal,No,Incomplete,No,Moderate,Cesarean,Home,Hilot/TBA,Low (<2500 g),Yes
+R-0905,2025,Brgy H,Purok 4,35,1,2,15,7,Underweight,Elevated,No,Complete,No,Moderate,Normal vaginal,Health facility,Nurse,Low (<2500 g),No
+R-0906,2025,Brgy H,Purok 4,32,1,2,13,3,Underweight,High,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0907,2025,Brgy H,Purok 2,34,2,3,20,2,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0908,2025,Brgy H,Purok 3,41,4,5,13,6,Normal,High,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0909,2025,Brgy H,Purok 4,33,3,4,16,4,Normal,High,No,Complete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0910,2025,Brgy H,Purok 1,32,1,2,13,3,Obese,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0911,2025,Brgy H,Purok 2,21,0,1,13,1,Underweight,High,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0912,2025,Brgy H,Purok 3,37,5,6,15,6,Obese,High,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0913,2025,Brgy H,Purok 2,15,0,1,14,3,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0914,2025,Brgy H,Purok 1,36,4,5,17,0,Normal,Normal,No,Complete,Yes,Far,Cesarean,Health facility,Midwife,Normal,Yes
+R-0915,2025,Brgy H,Purok 3,33,2,4,17,2,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0916,2025,Brgy H,Purok 2,23,1,2,15,5,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0917,2025,Brgy H,Purok 3,22,0,1,18,5,Underweight,High,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,Yes
+R-0918,2025,Brgy H,Purok 3,31,1,3,15,7,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0919,2025,Brgy H,Purok 4,27,0,1,11,8,Overweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0920,2025,Brgy H,Purok 1,36,1,2,15,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Low (<2500 g),Yes
+R-0921,2025,Brgy H,Purok 1,29,1,2,18,5,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0922,2025,Brgy I,Purok 1,20,0,2,11,4,Underweight,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0923,2025,Brgy I,Purok 3,23,1,2,20,4,Normal,Normal,No,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0924,2025,Brgy I,Purok 2,27,0,1,23,3,Normal,Normal,Yes,Complete,No,Far,Cesarean,Health facility,Physician,Normal,Yes
+R-0925,2025,Brgy I,Purok 4,34,4,5,12,6,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0926,2025,Brgy I,Purok 2,40,2,3,14,3,Underweight,Normal,No,Incomplete,No,Far,Cesarean,Home,Hilot/TBA,Low (<2500 g),Yes
+R-0927,2025,Brgy I,Purok 2,33,2,3,13,6,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0928,2025,Brgy I,Purok 1,36,4,5,14,3,Underweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0929,2025,Brgy I,Purok 2,32,1,2,13,6,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0930,2025,Brgy I,Purok 1,26,0,1,15,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0931,2025,Brgy I,Purok 4,30,3,4,16,1,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0932,2025,Brgy I,Purok 1,36,3,4,14,3,Overweight,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,Yes
+R-0933,2025,Brgy I,Purok 1,37,7,8,8,9,Obese,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0934,2025,Brgy I,Purok 2,22,0,1,13,6,Overweight,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0935,2025,Brgy I,Purok 1,44,4,5,21,3,Obese,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0936,2025,Brgy I,Purok 4,20,0,1,14,6,Underweight,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0937,2025,Brgy I,Purok 4,33,1,2,21,3,Underweight,High,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0938,2025,Brgy I,Purok 3,37,2,3,20,6,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0939,2025,Brgy I,Purok 1,27,0,1,21,4,Normal,High,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0940,2025,Brgy I,Purok 2,26,1,2,17,2,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0941,2025,Brgy I,Purok 1,26,3,4,12,4,Normal,Elevated,No,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0942,2025,Brgy I,Purok 1,31,1,2,11,5,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0943,2025,Brgy I,Purok 3,25,1,2,17,4,Obese,Normal,No,Complete,No,Far,Cesarean,Health facility,Midwife,Low (<2500 g),Yes
+R-0944,2025,Brgy I,Purok 3,33,5,7,7,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0945,2025,Brgy I,Purok 3,30,3,4,14,6,Overweight,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Physician,Normal,No
+R-0946,2025,Brgy I,Purok 2,21,1,2,16,3,Obese,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0947,2025,Brgy I,Purok 1,19,0,1,13,7,Overweight,Elevated,No,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,Yes
+R-0948,2025,Brgy I,Purok 3,30,2,3,13,7,Normal,High,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0949,2025,Brgy J,Purok 4,29,4,5,14,5,Normal,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Nurse,Low (<2500 g),Yes
+R-0950,2025,Brgy J,Purok 2,37,3,4,13,8,Overweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Nurse,Normal,No
+R-0951,2025,Brgy J,Purok 4,22,0,1,12,7,Underweight,Normal,Yes,Incomplete,No,Far,Normal vaginal,Health facility,Nurse,Normal,No
+R-0952,2025,Brgy J,Purok 2,24,0,1,22,2,Overweight,Elevated,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0953,2025,Brgy J,Purok 1,23,0,1,15,5,Overweight,Normal,No,Complete,No,Moderate,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0954,2025,Brgy J,Purok 1,21,1,2,15,5,Overweight,Normal,No,Incomplete,No,Moderate,Normal vaginal,Health facility,Midwife,Normal,No
+R-0955,2025,Brgy J,Purok 4,15,0,1,15,6,Overweight,Elevated,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Low (<2500 g),Yes
+R-0956,2025,Brgy J,Purok 1,22,0,1,22,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Home,Hilot/TBA,Normal,No
+R-0957,2025,Brgy J,Purok 3,26,2,3,17,1,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0958,2025,Brgy J,Purok 4,33,3,4,10,2,Normal,Normal,No,Incomplete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0959,2025,Brgy J,Purok 1,23,1,2,11,8,Normal,Normal,Yes,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
+R-0960,2025,Brgy J,Purok 4,18,0,1,19,4,Normal,Normal,No,Complete,No,Far,Normal vaginal,Health facility,Midwife,Normal,No
